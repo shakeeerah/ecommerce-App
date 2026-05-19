@@ -1,7 +1,7 @@
 {
   "userElement": {
   "Register": "a[href='/register']",
-  "genderRaiobutton": "#gender-female",
+  "gender": "#gender-female",
   "firstNameField": "#FirstName",
   "lastNameField": "#LastName",
   "emailField": "#Email",
@@ -9,12 +9,14 @@
   "confirmPasswordField": "#ConfirmPassword",
   "registerButton": "#register-button",
   "Login": "a[href='/login']",
-  "Login Button": "input[value='Log in']"
+  "LoginButton": "input[value='Log in']",
+  "otpField": ".result"
 },
 
 "userData": {
   "First Name": "John",
-  "Last Name": "Doe"
+  "Last Name": "Doe",
+  "otpMessage": "Your registration completed"
   
 
 }

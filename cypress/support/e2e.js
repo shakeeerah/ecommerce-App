@@ -16,7 +16,7 @@
 // Import commands.js using ES2015 syntax:
 import './commands'
 import 'cypress-fill-command'
-import './Custom Commands/reguster/login.spec'
+import './Custom Commands/login.spec.js'
 
 beforeEach(()=>{
     Cypress.on('uncaught:exception', ()=>{
