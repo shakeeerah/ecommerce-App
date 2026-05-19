@@ -13,6 +13,7 @@
     "cypress": "^15.10.0"
   },
   "devDependencies": {
+    "@faker-js/faker": "^10.4.0",
     "cypress-fill-command": "^1.0.2"
   }
 }

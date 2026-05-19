@@ -1,0 +1,21 @@
+{
+  "userElement": {
+  "Register": "a[href='/register']",
+  "genderRaiobutton": "#gender-female",
+  "firstNameField": "#FirstName",
+  "lastNameField": "#LastName",
+  "emailField": "#Email",
+  "passwordField": "#Password",
+  "confirmPasswordField": "#ConfirmPassword",
+  "registerButton": "#register-button",
+  "Login": "a[href='/login']",
+  "Login Button": "input[value='Log in']"
+},
+
+"userData": {
+  "First Name": "John",
+  "Last Name": "Doe"
+  
+
+}
+}
